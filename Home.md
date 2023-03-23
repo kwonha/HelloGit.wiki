@@ -7,4 +7,4 @@
 
 - [스타워즈 옥토캣 보기](https://github.com/kwonha/HelloGit/wiki/SecondPage)
 
-- [[SecondPage]]
+- [[여기클릭|SecondPage]]
